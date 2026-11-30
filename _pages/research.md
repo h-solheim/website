@@ -1,3 +1,10 @@
+---
+layout: page
+title: Research
+permalink: /research/
+nav: true
+nav_order: 1
+---
 <div style="border: 1px solid #ccc; border-radius: 10px; padding: 16px; margin-bottom: 20px; background-color: #fafafa; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
   <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
     <div style="flex: 1; font-weight: bold; font-size: 16px;">
